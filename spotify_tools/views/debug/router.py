@@ -1,6 +1,6 @@
 from ninja import Router
-from mynewproject.views.debug.tasks import demo_celery_task
-from mynewproject.views.debug.schema import PingResponse
+from spotify_tools.views.debug.tasks import demo_celery_task
+from spotify_tools.views.debug.schema import PingResponse
 from django.utils import timezone
 from datetime import timedelta
 
